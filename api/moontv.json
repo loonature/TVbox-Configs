@@ -151,11 +151,6 @@
       "api": "http://hongniuzy2.com/api.php/provide/vod",
       "detail": "http://hongniuzy2.com"
     },
-    "hsckzyxyze46f": {
-      "name": "黄色仓库",
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
-      "detail": "https://hsckzy.xyz"
-    },
     "huyazynet1b8a": {
       "name": "虎牙",
       "api": "https://huyazy.net/api.php/provide/vod",
@@ -190,6 +185,11 @@
       "name": "金鹰",
       "api": "https://jyzyapi.com/provide/vod",
       "detail": "https://jyzyapi.com"
+    },
+    "lovedannet14a4": {
+      "name": "艾旦",
+      "api": "https://lovedan.net/api.php/provide/vod",
+      "detail": "https://lovedan.net"
     },
     "m3u8apiyhzycomcb88": {
       "name": "樱花",
