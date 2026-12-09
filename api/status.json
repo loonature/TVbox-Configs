@@ -1,0 +1,5687 @@
+{
+  "updated_at": "2026-12-09T09:12:59Z",
+  "next_update_at": "2026-12-16T09:12:59Z",
+  "interval_hours": 168,
+  "total": 104,
+  "alive": 75,
+  "unverified": 27,
+  "dead": 2,
+  "from_feed": 104,
+  "deduped": 0,
+  "duration_ms": 42848,
+  "sources": [
+    {
+      "id": "91mdme-9ef4",
+      "name": "麻豆 - NSFW",
+      "api": "https://91md.me/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1379,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 924
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 591
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 990
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 752
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 793
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1055
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 912
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1379
+        }
+      ]
+    },
+    {
+      "id": "155apicom-b897",
+      "name": "155 - NSFW",
+      "api": "https://155api.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 271,
+      "searchable": true,
+      "vods": 16,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 264
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 201
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 44
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 107
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 79
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 309
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 230
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 271
+        }
+      ]
+    },
+    {
+      "id": "apiyutucom-4aa7",
+      "name": "玉兔 - NSFW",
+      "api": "https://apiyutu.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 3427,
+      "searchable": true,
+      "vods": 5,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 193
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 171
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 126
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 215
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 204
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 333
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 4636
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 3427
+        }
+      ]
+    },
+    {
+      "id": "fhapi9com-dd5b",
+      "name": "番号 - NSFW",
+      "api": "http://fhapi9.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 470,
+      "searchable": true,
+      "vods": 2,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 534
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 406
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 478
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 472
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 439
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 487
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 477
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 470
+        }
+      ]
+    },
+    {
+      "id": "apilsbzy1com-d376",
+      "name": "老色逼 - NSFW",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 3660,
+      "searchable": true,
+      "vods": 5,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 252
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 178
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 226
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 243
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 207
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 319
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 4938
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 3660
+        }
+      ]
+    },
+    {
+      "id": "apixiaojizylive-5d90",
+      "name": "小鸡 - NSFW",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 408,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 937
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1203
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1195
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1071
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1173
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 408
+        }
+      ]
+    },
+    {
+      "id": "apidanaizicom-5808",
+      "name": "大奶子 - NSFW",
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1344,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1190
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1169
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1262
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1426
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1213
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1228
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1174
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1344
+        }
+      ]
+    },
+    {
+      "id": "jkunzyapicom-0029",
+      "name": "jkun - NSFW",
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 121,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 99
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 17
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 442
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 12
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 116
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 100
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 121
+        }
+      ]
+    },
+    {
+      "id": "lbapi9com-3ad0",
+      "name": "乐播 - NSFW",
+      "api": "https://lbapi9.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 338,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1137
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 388
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 343
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 4052
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1082
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1197
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 403
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 338
+        }
+      ]
+    },
+    {
+      "id": "naixxzycom-6e0f",
+      "name": "奶香 - NSFW",
+      "api": "https://Naixxzy.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 252,
+      "searchable": false,
+      "vods": 50,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 641
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 605
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 589
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 643
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 637
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 198
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 239
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 252
+        }
+      ]
+    },
+    {
+      "id": "beiyongslapibfcom-7cb2",
+      "name": "森林 - NSFW",
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 210,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 208
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 161
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 191
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 256
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 281
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 319
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 322
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 210
+        }
+      ]
+    },
+    {
+      "id": "apiljcom-3802",
+      "name": "辣椒 - NSFW",
+      "api": "https://apilj.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 973,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 948
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 722
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 890
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 832
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 822
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 916
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 958
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 973
+        }
+      ]
+    },
+    {
+      "id": "shayuapicom-ceaf",
+      "name": "鲨鱼 - NSFW",
+      "api": "https://shayuapi.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 948,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 944
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 778
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 926
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 895
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 845
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 969
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1010
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 948
+        }
+      ]
+    },
+    {
+      "id": "apidouapicc-fb26",
+      "name": "豆豆 - NSFW",
+      "api": "https://api.douapi.cc/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 496,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 470
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 585
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 487
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 565
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 538
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 498
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 762
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 496
+        }
+      ]
+    },
+    {
+      "id": "apiddapicc-3751",
+      "name": "滴滴 - NSFW",
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 552,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 630
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 656
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 640
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 651
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 630
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 676
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 960
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 552
+        }
+      ]
+    },
+    {
+      "id": "heiliaozyapicom-47f3",
+      "name": "黑料 - NSFW",
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 301,
+      "searchable": false,
+      "vods": 50,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 336
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 503
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1018
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 310
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 297
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 316
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 459
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 301
+        }
+      ]
+    },
+    {
+      "id": "thzy1me-83c3",
+      "name": "桃花 - NSFW",
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1527,
+      "searchable": true,
+      "vods": 9,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1657
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1701
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1473
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1676
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1676
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1664
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1633
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1527
+        }
+      ]
+    },
+    {
+      "id": "jingpinxcom-d5f6",
+      "name": "精品 - NSFW",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1033,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1067
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1278
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1043
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1270
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1262
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1212
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1111
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1033
+        }
+      ]
+    },
+    {
+      "id": "apisouavzywnet-1b3f",
+      "name": "souavZY - NSFW",
+      "api": "https://api.souavzyw.net/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 3,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 911
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 974
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 941
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1048
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1000
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "msniicom-6305",
+      "name": "美少女 - NSFW",
+      "api": "https://www.msnii.com/api/json.php",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 148,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 201
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 100
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 192
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 242
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 142
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 377
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 125
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 148
+        }
+      ]
+    },
+    {
+      "id": "pgxdycom-1404",
+      "name": "黄AVZY - NSFW",
+      "api": "https://www.pgxdy.com/api/json.php",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 234,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 378
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 207
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 171
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 200
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 160
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 196
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 138
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 234
+        }
+      ]
+    },
+    {
+      "id": "kxgavcom-ba11",
+      "name": "白嫖 - NSFW",
+      "api": "https://www.kxgav.com/api/json.php",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 349,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 375
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 104
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 169
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 384
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 176
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 149
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 162
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 349
+        }
+      ]
+    },
+    {
+      "id": "xingba222com-b774",
+      "name": "杏吧 - NSFW",
+      "api": "https://xingba222.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 357,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 635
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 381
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 636
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1331
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 563
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 626
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 616
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 357
+        }
+      ]
+    },
+    {
+      "id": "dadiapicom-6f2f",
+      "name": "大地 - NSFW",
+      "api": "https://dadiapi.com/feifei",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1252,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1268
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 915
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1185
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1144
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1102
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1151
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1276
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1252
+        }
+      ]
+    },
+    {
+      "id": "caijisemaozynet-37da",
+      "name": "色猫 - NSFW",
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "empty",
+      "latency_ms": 242,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 241
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 178
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 255
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 338
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 333
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 387
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 289
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 242
+        }
+      ]
+    },
+    {
+      "id": "aosikazycom-c8ae",
+      "name": "奥斯卡 - NSFW",
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 591,
+      "searchable": false,
+      "vods": 50,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 535
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 412
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 621
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 500
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 500
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 148
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 176
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 591
+        }
+      ]
+    },
+    {
+      "id": "360zycom-333a",
+      "name": "360",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 928,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1214
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 728
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1550
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 681
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1189
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1174
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 2142
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 928
+        }
+      ]
+    },
+    {
+      "id": "cjyayazynet-36ff",
+      "name": "鸭鸭",
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 359,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 162
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 94
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 157
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 163
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 164
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 151
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 141
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 359
+        }
+      ]
+    },
+    {
+      "id": "apiguangsuapicom-c3dd",
+      "name": "光速",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 307,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 227
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 271
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 327
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 231
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 422
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 517
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 366
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 307
+        }
+      ]
+    },
+    {
+      "id": "tyyszyapicom-1250",
+      "name": "天涯",
+      "api": "https://tyyszyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 258,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 214
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 154
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 210
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 147
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 150
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 127
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 205
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 258
+        }
+      ]
+    },
+    {
+      "id": "haohuazycom-3cf6",
+      "name": "豪华",
+      "api": "https://haohuazy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 698,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 918
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 632
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1908
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 3952
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 779
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 893
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 876
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 698
+        }
+      ]
+    },
+    {
+      "id": "jipinvip1com-71c5",
+      "name": "新极品",
+      "api": "https://jipinvip1.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1056,
+      "searchable": true,
+      "vods": 7,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1197
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1071
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1031
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1206
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1116
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1336
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1147
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1056
+        }
+      ]
+    },
+    {
+      "id": "apiwujinapime-5b17",
+      "name": "无尽",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 190,
+      "searchable": true,
+      "vods": 9,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 128
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 68
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 270
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 160
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 236
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 376
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 227
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 190
+        }
+      ]
+    },
+    {
+      "id": "bfzyapicom-e396",
+      "name": "暴风",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 710,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 988
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 382
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 861
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 817
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 772
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 749
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 812
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 710
+        }
+      ]
+    },
+    {
+      "id": "zuidazyme-e023",
+      "name": "最大",
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 208,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 223
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 122
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 211
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 426
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 283
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 425
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 199
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 208
+        }
+      ]
+    },
+    {
+      "id": "jszyapicom-1d31",
+      "name": "极速",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 210,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 151
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 268
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 218
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 279
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 288
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 348
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 214
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 210
+        }
+      ]
+    },
+    {
+      "id": "iqiyizyapicom-fe5d",
+      "name": "爱奇艺",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1235,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1804
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1578
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 2558
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 3442
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 2042
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1869
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 2437
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1235
+        }
+      ]
+    },
+    {
+      "id": "apiniuniuzyme-512b",
+      "name": "牛牛",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 341,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 150
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 103
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 146
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 162
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 167
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 161
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 156
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 341
+        }
+      ]
+    },
+    {
+      "id": "apimaoyanapitop-d965",
+      "name": "猫眼",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 727,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 737
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 644
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 756
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 681
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 667
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 764
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 732
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 727
+        }
+      ]
+    },
+    {
+      "id": "suonizynet-b5a2",
+      "name": "索尼",
+      "api": "https://suonizy.net/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 278,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 207
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 125
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 207
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 237
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 242
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 234
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 143
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 278
+        }
+      ]
+    },
+    {
+      "id": "hongniuzy2com-c32e",
+      "name": "红牛",
+      "api": "http://hongniuzy2.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 265,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 269
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 234
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 277
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 280
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 301
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 459
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 314
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 265
+        }
+      ]
+    },
+    {
+      "id": "mtzy5com-9196",
+      "name": "茅台",
+      "api": "https://mtzy5.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 822,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 552
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 622
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 530
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 571
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 600
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 533
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1038
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 822
+        }
+      ]
+    },
+    {
+      "id": "huyazynet-1b8a",
+      "name": "虎牙",
+      "api": "https://huyazy.net/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 314,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 382
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 309
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 451
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 440
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 387
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 499
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 423
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 314
+        }
+      ]
+    },
+    {
+      "id": "dbzytv-b83a",
+      "name": "豆瓣",
+      "api": "https://dbzy.tv/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "subocjcom-7ee9",
+      "name": "速播",
+      "api": "https://subocj.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 757,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 785
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 656
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1384
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 784
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 808
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1530
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 821
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 757
+        }
+      ]
+    },
+    {
+      "id": "suboziyuannet-3b5c",
+      "name": "速播 (suboziyuan.net 2)",
+      "api": "https://www.suboziyuan.net/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 508,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 345
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 450
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 604
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1590
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 545
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 579
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 363
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 508
+        }
+      ]
+    },
+    {
+      "id": "jyzyapicom-f2b1",
+      "name": "金鹰",
+      "api": "https://jyzyapi.com/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 275,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 125
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 95
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 57
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 123
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 108
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 263
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 341
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 275
+        }
+      ]
+    },
+    {
+      "id": "ffzy5tv-0d43",
+      "name": "非凡",
+      "api": "https://ffzy5.tv/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 293,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 317
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 152
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 274
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1022
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1061
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 315
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1094
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 293
+        }
+      ]
+    },
+    {
+      "id": "p2100net-c74a",
+      "name": "飘零影院",
+      "api": "https://p2100.net/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "forbidden",
+      "latency_ms": 69,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 74
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 87
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 55
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 94
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 116
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 86
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 96
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 69
+        }
+      ]
+    },
+    {
+      "id": "mdzyapicom-f19e",
+      "name": "魔都",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 211,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 417
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 248
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 320
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 326
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 309
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 394
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 278
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 211
+        }
+      ]
+    },
+    {
+      "id": "dadiapicom-c875",
+      "name": "大地",
+      "api": "https://dadiapi.com/api.php",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 358,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1030
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 818
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 946
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 926
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 872
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 990
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1008
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 358
+        }
+      ]
+    },
+    {
+      "id": "ikunzyapicom-b67a",
+      "name": "爱坤",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 578,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 188
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 130
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 251
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 291
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 266
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1012
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 220
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 578
+        }
+      ]
+    },
+    {
+      "id": "slapibfcom-0dc8",
+      "name": "森林",
+      "api": "https://slapibf.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 174,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 206
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 184
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 181
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 273
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 261
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 313
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 271
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 174
+        }
+      ]
+    },
+    {
+      "id": "m3u8apiyhzycom-cb88",
+      "name": "樱花",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 358,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 272
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 389
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 294
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 301
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 342
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 366
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 272
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 358
+        }
+      ]
+    },
+    {
+      "id": "xxavscom-ef06",
+      "name": "湿乐园",
+      "api": "https://xxavs.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 150,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 307
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 254
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 103
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 301
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 234
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 299
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 164
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 150
+        }
+      ]
+    },
+    {
+      "id": "fqzyme-3689",
+      "name": "番茄",
+      "api": "https://fqzy.me/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1411,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 1465
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1561
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1331
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1589
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1481
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1495
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1398
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1411
+        }
+      ]
+    },
+    {
+      "id": "bhziyuancom-9ae9",
+      "name": "百花",
+      "api": "https://bhziyuan.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 841,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 822
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 723
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 822
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 775
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 797
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 870
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1355
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 841
+        }
+      ]
+    },
+    {
+      "id": "xxibaozywcom-705f",
+      "name": "细胞网",
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 575,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 575
+        }
+      ]
+    },
+    {
+      "id": "caijisemaozynet-dfe0",
+      "name": "色猫",
+      "api": "https://caiji.semaozy.net/inc/api.php",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 244,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 242
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 126
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 223
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 302
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 151
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 253
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 233
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 244
+        }
+      ]
+    },
+    {
+      "id": "apivnzyzcom-f211",
+      "name": "越南",
+      "api": "https://api.vnzyz.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 90,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 60
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 32
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 86
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 82
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 61
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 70
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 90
+        }
+      ]
+    },
+    {
+      "id": "xiangjiaozywcom-18d1",
+      "name": "香蕉",
+      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "hsckzy888com-c558",
+      "name": "X色仓库",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "down",
+      "reason": "http_5xx",
+      "latency_ms": 79,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 1,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 92
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 179
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 664
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 157
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 752
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 958
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 721
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 79
+        }
+      ]
+    },
+    {
+      "id": "apiokzycom-0b2f",
+      "name": "ok",
+      "api": "https://api.okzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apiukuzycom-b0c5",
+      "name": "u酷",
+      "api": "https://api.ukuzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apiyzzycom-868d",
+      "name": "优质",
+      "api": "https://api.yzzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apiryzycom-9b5c",
+      "name": "如意",
+      "api": "https://api.ryzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "timeout",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apikczycom-fdf3",
+      "name": "快车",
+      "api": "https://api.kczy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apixlzycom-8dd2",
+      "name": "新浪",
+      "api": "https://api.xlzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "timeout",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apihnzy2com-c627",
+      "name": "红牛 (api.hnzy2.com 2)",
+      "api": "https://api.hnzy2.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apijyzycom-e6cb",
+      "name": "金鹰 (api.jyzy.com 2)",
+      "api": "https://api.jyzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apisdzycom-0b2f",
+      "name": "闪电",
+      "api": "https://api.sdzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apiyjzycom-bd87",
+      "name": "雅集",
+      "api": "https://api.yjzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apickzycom-36c4",
+      "name": "ck",
+      "api": "https://api.ckzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "conn",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "apiapibdzycom-e19b",
+      "name": "百度云",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1744,
+      "searchable": true,
+      "vods": 2,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 809
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 987
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 942
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1724
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1036
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 776
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 812
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1744
+        }
+      ]
+    },
+    {
+      "id": "lovedannet-14a4",
+      "name": "艾旦",
+      "api": "https://lovedan.net/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "forbidden",
+      "latency_ms": 764,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 1,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 2391
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 2773
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 2163
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 2328
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 3208
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 3344
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 2330
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 764
+        }
+      ]
+    },
+    {
+      "id": "xrbspcom-047a",
+      "name": "清水源",
+      "api": "https://www.xrbsp.com/api/json.php",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 114,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 160
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 318
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 191
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 167
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 145
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 150
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 343
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 114
+        }
+      ]
+    },
+    {
+      "id": "gdlspcom-0a36",
+      "name": "香系源",
+      "api": "https://www.gdlsp.com/api/json.php",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 152,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": true,
+          "ms": 206
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 136
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 173
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 143
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 170
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 182
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 339
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 152
+        }
+      ]
+    },
+    {
+      "id": "lbapibycom-8624",
+      "name": "AIvin",
+      "api": "http://lbapiby.com/api.php/provide/vod",
+      "group": "成人",
+      "origin": "feed",
+      "enabled": true,
+      "state": "down",
+      "reason": "http_5xx",
+      "latency_ms": 449,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 461
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 354
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 472
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 450
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 466
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 437
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 480
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 449
+        }
+      ]
+    },
+    {
+      "id": "hsckzyxyz-e46f",
+      "name": "黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 723,
+      "searchable": true,
+      "vods": 1,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 66
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 165
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 106
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 160
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 125
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 233
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 152
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 723
+        }
+      ]
+    },
+    {
+      "id": "apibwzyzcom-a297",
+      "name": "百万",
+      "api": "https://api.bwzyz.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "conn",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "91jpzywcom-770f",
+      "name": "91-精品",
+      "api": "https://91jpzyw.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "forbidden",
+      "latency_ms": 82,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 167
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 242
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 121
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 135
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 185
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 251
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 203
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 82
+        }
+      ]
+    },
+    {
+      "id": "yyzywcjcom-a727",
+      "name": "优优",
+      "api": "https://www.yyzywcj.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 107,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 186
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 524
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 92
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 387
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 389
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 297
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 206
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 107
+        }
+      ]
+    },
+    {
+      "id": "xzybb2com-df13",
+      "name": "幸",
+      "api": "https://xzybb2.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 8,
+      "history": [
+        {
+          "t": "2026-11-30T08:51:44Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "caijidbzy5com-6b34",
+      "name": "豆瓣 (caiji.dbzy5.com 2)",
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "dns",
+      "latency_ms": 0,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 7,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 0
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "caijimaotaizycc-c199",
+      "name": "茅台 (caiji.maotaizy.cc 2)",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1282,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 614
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 518
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 562
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 551
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 552
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1036
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1282
+        }
+      ]
+    },
+    {
+      "id": "wolongzywcom-9411",
+      "name": "卧龙",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 509,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 7,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 711
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 494
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 666
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 839
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 783
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 677
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 509
+        }
+      ]
+    },
+    {
+      "id": "caijidyttzyapicom-6955",
+      "name": "电影天堂",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 374,
+      "searchable": true,
+      "vods": 7,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 205
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 235
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 389
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 432
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 606
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 494
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 374
+        }
+      ]
+    },
+    {
+      "id": "cjlzcaijicom-1c4d",
+      "name": "量子",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1019,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1079
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 2959
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1312
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1227
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1302
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1464
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1019
+        }
+      ]
+    },
+    {
+      "id": "360zyzzcom-d671",
+      "name": "360 (360zyzz.com 2)",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 810,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1440
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 771
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 896
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 846
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 813
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 814
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 810
+        }
+      ]
+    },
+    {
+      "id": "apiffzyapicom-18ee",
+      "name": "非凡 (api.ffzyapi.com 2)",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1796,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1038
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 1730
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 1156
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1302
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 961
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1365
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1796
+        }
+      ]
+    },
+    {
+      "id": "apizuidapicom-a691",
+      "name": "最大 (api.zuidapi.com 2)",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 392,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 204
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 235
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 303
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 111
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 344
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 281
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 392
+        }
+      ]
+    },
+    {
+      "id": "apixinlangapicom-94e2",
+      "name": "新浪 (api.xinlangapi.com 2)",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 385,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 363
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 355
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 307
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 393
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 365
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 349
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 385
+        }
+      ]
+    },
+    {
+      "id": "apiwwzytv-28d9",
+      "name": "旺旺",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "limited",
+      "reason": "not_api",
+      "latency_ms": 493,
+      "searchable": false,
+      "vods": 0,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 7,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": false,
+          "ms": 516
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": false,
+          "ms": 584
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": false,
+          "ms": 542
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": false,
+          "ms": 661
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": false,
+          "ms": 707
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": false,
+          "ms": 637
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": false,
+          "ms": 493
+        }
+      ]
+    },
+    {
+      "id": "subocaijicom-2e8e",
+      "name": "速播 (subocaiji.com 2)",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 347,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 310
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 543
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 591
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 560
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 443
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 551
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 347
+        }
+      ]
+    },
+    {
+      "id": "jinyingzycom-8e28",
+      "name": "金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 142,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 260
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 430
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 447
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 483
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 451
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 314
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 142
+        }
+      ]
+    },
+    {
+      "id": "apiukuapi88com-5c8f",
+      "name": "U酷影视",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 320,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 100
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 304
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 349
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 375
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 406
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 376
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 320
+        }
+      ]
+    },
+    {
+      "id": "caijimoduapicc-c774",
+      "name": "魔都动漫",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "group": "动漫",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 593,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 237
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 320
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 616
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 311
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 475
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 225
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 593
+        }
+      ]
+    },
+    {
+      "id": "cjrycjapicom-1977",
+      "name": "如意 (cj.rycjapi.com 2)",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 2144,
+      "searchable": true,
+      "vods": 3,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 1328
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 2271
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 3117
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1530
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1524
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 1606
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 2144
+        }
+      ]
+    },
+    {
+      "id": "hhzyapicom-0fd9",
+      "name": "豪华 (hhzyapi.com 2)",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 287,
+      "searchable": true,
+      "vods": 8,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T08:56:03Z",
+          "ok": true,
+          "ms": 318
+        },
+        {
+          "t": "2026-11-30T09:09:09Z",
+          "ok": true,
+          "ms": 297
+        },
+        {
+          "t": "2026-11-30T09:11:41Z",
+          "ok": true,
+          "ms": 2094
+        },
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 328
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 380
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 352
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 287
+        }
+      ]
+    },
+    {
+      "id": "apiyyzy-tvvip-7720",
+      "name": "优质库1080zyk",
+      "api": "https://api.yyzy-tv.vip/inc/api_mac10.php",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 475,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 517
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 366
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 533
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 475
+        }
+      ]
+    },
+    {
+      "id": "cjlziapicom-e175",
+      "name": "量子备用",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 1849,
+      "searchable": true,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 1295
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 1260
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 3220
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 1849
+        }
+      ]
+    },
+    {
+      "id": "suoniapicom-3e78",
+      "name": "索尼 (suoniapi.com 2)",
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 55,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 270
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 293
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 221
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 55
+        }
+      ]
+    },
+    {
+      "id": "caijikuaichezyorg-28a3",
+      "name": "快车 (caiji.kuaichezy.org 2)",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 267,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 155
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 184
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 133
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 267
+        }
+      ]
+    },
+    {
+      "id": "xsdsdzyapicom-de41",
+      "name": "闪电 (xsd.sdzyapi.com 2)",
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "group": "综合",
+      "origin": "feed",
+      "enabled": true,
+      "state": "ok",
+      "latency_ms": 298,
+      "searchable": false,
+      "vods": 20,
+      "checked_at": "2026-12-09T09:12:59Z",
+      "streak": 0,
+      "history": [
+        {
+          "t": "2026-11-30T09:22:15Z",
+          "ok": true,
+          "ms": 155
+        },
+        {
+          "t": "2026-12-01T02:20:35Z",
+          "ok": true,
+          "ms": 153
+        },
+        {
+          "t": "2026-12-06T22:39:29Z",
+          "ok": true,
+          "ms": 141
+        },
+        {
+          "t": "2026-12-09T09:12:59Z",
+          "ok": true,
+          "ms": 298
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# 只给网页「测试」按钮调用，不需要手动运行
+name: 测试单个源（网页测试按钮用）
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: '要检测的 CMS 接口地址'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-source
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Go
+        uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          # 无第三方依赖，无需缓存
+          cache: false
+
+      - name: Build
+        run: go build -o bin/tvboxgen ./cmd/tvboxgen
+
+      - name: Probe
+        env:
+          TARGET: ${{ inputs.url }}
+        run: ./bin/tvboxgen -probe="$TARGET" -probe-out=api/probe.json -timeout=12s
+
+      - name: Commit result
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/probe.json
+          if git diff --staged --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "chore: 云端检测视频源结果"
+          BRANCH_NAME="${GITHUB_REF_NAME:-main}"
+          git pull --rebase --autostash origin "$BRANCH_NAME"
+          git push origin "HEAD:$BRANCH_NAME"
