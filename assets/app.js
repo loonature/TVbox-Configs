@@ -6,7 +6,7 @@
 
   // The page belongs to whoever serves it: <owner>.github.io/<repo>. Forking the
   // project needs no edit, the api calls and probe polling follow the fork.
-  var FALLBACK = { owner: 'looomix', repo: 'TVbox-Configs' };
+  var FALLBACK = { owner: 'loonature', repo: 'TVbox-Configs' };
 
   function repoContext() {
     // custom domains cannot be derived from the url: set window.TVBOX_REPO before

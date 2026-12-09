@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // testReport is a one-source report; writeArtifacts only needs the fields it
@@ -28,7 +28,7 @@ func testReport(stamp string) *model.Report {
 func TestWriteArtifactsFilesStayInSync(t *testing.T) {
 	dir := t.TempDir()
 	stamp := "2026-11-30T09:00:00Z"
-	if err := writeArtifacts(dir, "looomix", "TVbox-Configs", "main", testReport(stamp)); err != nil {
+	if err := writeArtifacts(dir, "loonature", "TVbox-Configs", "main", testReport(stamp)); err != nil {
 		t.Fatal(err)
 	}
 	read := func(name string) string {
@@ -99,7 +99,7 @@ func TestWriteArtifactsFilesStayInSync(t *testing.T) {
 	// A later publish must change both entry files, so git shows one coherent
 	// refresh across every artifact instead of stale timestamps.
 	next := "2026-12-01T09:00:00Z"
-	if err := writeArtifacts(dir, "looomix", "TVbox-Configs", "main", testReport(next)); err != nil {
+	if err := writeArtifacts(dir, "loonature", "TVbox-Configs", "main", testReport(next)); err != nil {
 		t.Fatal(err)
 	}
 	if second := read("index.json"); second == firstIndex || !strings.Contains(second, next) {

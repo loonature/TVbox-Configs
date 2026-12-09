@@ -16,11 +16,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/looomix/tvbox-configs/internal/feed"
-	"github.com/looomix/tvbox-configs/internal/gen"
-	"github.com/looomix/tvbox-configs/internal/mirror"
-	"github.com/looomix/tvbox-configs/internal/model"
-	"github.com/looomix/tvbox-configs/internal/probe"
+	"github.com/loonature/tvbox-configs/internal/feed"
+	"github.com/loonature/tvbox-configs/internal/gen"
+	"github.com/loonature/tvbox-configs/internal/mirror"
+	"github.com/loonature/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/probe"
 )
 
 func main() {
@@ -402,7 +402,7 @@ func consumeFeeds(path string, ff model.FeedFile, consumed []string) {
 // repoDefaults reads the repository identity from the environment, so a fork's
 // own subscription links are generated instead of the upstream ones.
 func repoDefaults() (owner, repo, branch string) {
-	owner, repo, branch = "looomix", "TVbox-Configs", "main"
+	owner, repo, branch = "loonature", "TVbox-Configs", "main"
 	if full := strings.TrimSpace(os.Getenv("GITHUB_REPOSITORY")); full != "" {
 		if i := strings.Index(full, "/"); i > 0 {
 			owner, repo = full[:i], full[i+1:]

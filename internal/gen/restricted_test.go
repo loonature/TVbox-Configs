@@ -3,7 +3,7 @@ package gen
 import (
 	"testing"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // adultReport mixes one publishable source with two restricted ones, one of

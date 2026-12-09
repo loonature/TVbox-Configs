@@ -3,7 +3,7 @@ package gen
 import (
 	"testing"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 func TestNormalizeAPI(t *testing.T) {

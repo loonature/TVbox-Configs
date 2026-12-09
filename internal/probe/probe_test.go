@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 const okJSON = `{"list":[{"vod_name":"测试影片","vod_play_url":"第1集$https://cdn.example.com/1.m3u8"}]}`

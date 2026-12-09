@@ -4,7 +4,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // ClientSource is one superset entry accepted by OuonnkiTV, KVideo and LibreTV.

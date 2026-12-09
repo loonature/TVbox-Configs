@@ -1,3 +1,3 @@
-module github.com/looomix/tvbox-configs
+module github.com/loonature/tvbox-configs
 
 go 1.21

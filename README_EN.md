@@ -2,14 +2,14 @@
 
 Aggregates public video endpoints, verifies each one against a real CMS response, deduplicates and classifies them, then publishes subscriptions that TVBox, YSC and MoonTV clients can import directly. GitHub Actions regenerates every Monday 00:00 (UTC+8); edits can be published immediately from the admin page.
 
-[中文](README.md) · [Disclaimer](DISCLAIMER_EN.md) · [Admin page](https://looomix.github.io/TVbox-Configs/) · [Live status](api/status.json)
+[中文](README.md) · [Disclaimer](DISCLAIMER_EN.md) · [Admin page](https://loonature.github.io/TVbox-Configs/) · [Live status](api/status.json)
 
 ## Quick start
 
 TVBox / YSC: Settings → Config URL, paste:
 
 ```
-https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json
+https://ghproxy.net/https://raw.githubusercontent.com/loonature/TVbox-Configs/main/api/tvbox.json
 ```
 
 If it fails, switch routes in order: `gh-proxy.org` → `ghfast.top` → Raw direct → GitHub Pages. The admin page lists and copies every route.

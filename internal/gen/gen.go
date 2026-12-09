@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // allowedGroups is the single source of truth for group labels. It must match

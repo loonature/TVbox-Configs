@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // pathNoise are the segments that only carry request parameters of one and the

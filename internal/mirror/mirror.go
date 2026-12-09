@@ -5,7 +5,7 @@ package mirror
 import (
 	"fmt"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // List returns the available routes, preferred one first.

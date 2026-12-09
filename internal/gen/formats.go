@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 // MoonTV builds the MoonTV / LunaTV config.json shape, so its 视频源配置 page can

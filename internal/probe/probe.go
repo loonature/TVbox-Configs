@@ -35,7 +35,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/looomix/tvbox-configs/internal/model"
+	"github.com/loonature/tvbox-configs/internal/model"
 )
 
 const (

@@ -7,7 +7,7 @@ import (
 func TestNormalizeFeedURL(t *testing.T) {
 	cases := map[string]string{
 		"https://github.com/puppet680/cms-config/blob/main/full_status.json": "https://raw.githubusercontent.com/puppet680/cms-config/main/full_status.json",
-		"https://github.com/looomix/box/raw/main/20260610.json":              "https://raw.githubusercontent.com/looomix/box/main/20260610.json",
+		"https://github.com/loonature/box/raw/main/20260610.json":              "https://raw.githubusercontent.com/loonature/box/main/20260610.json",
 		"https://raw.githubusercontent.com/a/b/main/x.json":                  "https://raw.githubusercontent.com/a/b/main/x.json",
 		"https://github.com/a/b/tree/main":                                   "https://github.com/a/b/tree/main",
 	}

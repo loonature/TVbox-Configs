@@ -2,14 +2,14 @@
 
 聚合公开视频接口，逐条按真实 CMS 响应探活、去重、分类，输出 TVBox / 影视仓 / MoonTV 等客户端可直接导入的订阅文件。GitHub Actions 每周一 00:00（北京时间）重新生成一次；源有改动可在管理页立即触发。
 
-[English](README_EN.md) · [免责声明](DISCLAIMER.md) · [管理页](https://looomix.github.io/TVbox-Configs/) · [实时状态](api/status.json)
+[English](README_EN.md) · [免责声明](DISCLAIMER.md) · [管理页](https://loonature.github.io/TVbox-Configs/) · [实时状态](api/status.json)
 
 ## 快速开始
 
 TVBox / 影视仓：设置 → 配置地址，填入：
 
 ```
-https://ghproxy.net/https://raw.githubusercontent.com/looomix/TVbox-Configs/main/api/tvbox.json
+https://ghproxy.net/https://raw.githubusercontent.com/loonature/TVbox-Configs/main/api/tvbox.json
 ```
 
 打不开时按顺序换线路：`gh-proxy.org` → `ghfast.top` → Raw 直连 → GitHub Pages。管理页「订阅地址」可一键复制全部线路。
