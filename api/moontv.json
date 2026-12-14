@@ -151,6 +151,16 @@
       "api": "http://hongniuzy2.com/api.php/provide/vod",
       "detail": "http://hongniuzy2.com"
     },
+    "hsckzy888comc558": {
+      "name": "X色仓库",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "detail": "https://hsckzy888.com"
+    },
+    "hsckzyxyze46f": {
+      "name": "黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "detail": "https://hsckzy.xyz"
+    },
     "huyazynet1b8a": {
       "name": "虎牙",
       "api": "https://huyazy.net/api.php/provide/vod",
