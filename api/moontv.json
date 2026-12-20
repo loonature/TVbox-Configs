@@ -26,11 +26,6 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com"
     },
-    "apimaoyanapitopd965": {
-      "name": "猫眼",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "detail": "https://api.maoyanapi.top"
-    },
     "apiniuniuzyme512b": {
       "name": "牛牛",
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
